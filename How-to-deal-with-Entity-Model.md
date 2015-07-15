@@ -22,9 +22,9 @@ The Basic Entity is the type of Entity that is the least complex to use. However
     
     $foo=new Entity();
     $foo->initialize("Foo");
-    $foo->setField("name","Cat");
+    $foo->set_field("name","Cat");
     $foo->save();
     
-    $bar=new Entity("Foo",$foo->getId());
-    $bar->setField("name","Dog");
+    $bar=new Entity("Foo",$foo->get_id());
+    $bar->set_field("name","Dog");
     $bar->delete();
