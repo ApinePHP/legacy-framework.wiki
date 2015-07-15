@@ -10,6 +10,8 @@ Its basic member is an ID which can be either an integer or a string depending o
 
 The APIne also includes a basic Entity class which extends the entity class and provides an rich and flexible interface for any kind of simple entity.
 
+The Entity Model is part of the default package and is automaticaly loaded.
+
 -
 
 ### Basic Entity
@@ -70,4 +72,80 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 
 ### User Defined Entity
 
-The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. The Entity interface is the basement into building user defined entities. It contains function definitions necessary for any user defined entity. It is already implemented into the AbstractEntity.
+The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. In order to use the Entity Model your Model class must inherit from the [AbstractEntity](..) class and follow rules from the [EntityInterface](..). Although its is not mandatory, we recommend to implement lazy loading into user defined entities especialy if an entity has other entities as member in order to boost performances of the application.
+
+#### Example
+
+    class Foo extends AbsrtactEntity{
+        private $id;
+        private $name;
+        
+        function __construct($a_id=null){
+            $this->_initialize("Foo",$a_id);
+            
+            $this->load();
+        }
+        
+        function load(){
+            $this->setId($this->_get_field("id"));
+            $this->setName($this->_get_field("name"));
+        }
+        
+        function save(){
+            if($this->getId()==null){
+                $this->_set_field("id",$this->getId());
+            }
+            if($this->getName()==null){
+                $this->_set_field("name",$this->getName());
+            }
+            
+            parent::_save();
+            
+            if($this->getId()==null){
+                $this->set_id($this->_get_id());
+            }
+        }
+        
+        function delete(){
+            parent::_destroy();
+        }
+        
+        function getId(){
+            return $this->id;
+        }
+        
+        function getName(){
+            return $this->name;
+        }
+        
+        function setId($a_id){
+            $this->id=$a_id;
+        }
+        
+        function setName($a_name){
+            $this->name=$a_name;
+        }
+    }
+        
+    
+    $foo=new Foo();
+    $foo->setName("Cat");
+    $foo->save();
+    
+    $bar=new Foo($foo->getId());
+    $bar->setName("Dog");
+    $bar->delete();
+
+#### Mandatory Methods
+
+`Entity::load()`
+   
+   Load data into entity 
+
+`Entity::save()`
+
+   Save entity
+
+`Entity::delete()`
+
+   Delete entity
