@@ -20,8 +20,6 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 
 #### Usage Example
     
-    require_once(SCRIPT_PATH."/lib/entity/Entity.php");
-    
     $foo=new Entity();
     $foo->initialize("Foo");
     $foo->set_field("name","Cat");
