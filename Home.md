@@ -9,4 +9,5 @@ APIne is a simple to use modular MVC Framework ready for the IotT (Internet of t
 
 The project must be set in a virtual host that must allow rewrites for the routes to work.
 
-[How to deal with Entity Model](https://github.com/Youmy001/apine_framework/wiki/How-to-deal-with-Entity-Model)
+## Framework Documentation
+* [How to deal with Entity Model](https://github.com/Youmy001/apine_framework/wiki/How-to-deal-with-Entity-Model)
