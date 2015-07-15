@@ -17,7 +17,6 @@ The APIne also includes a basic Entity class which extends the entity class and 
 The Basic Entity is the type of Entity that is the least complex to use. However, it is closer to a data mapper than anything else. In facts, it is a simple overlay to the data mapper class. It works directly with the data stored in the mapper which are the same as those stored in the database. It means that any of your buisness logic code will be done outside of it.
 
 #### Usage Example
-`
     
     require_once(SCRIPT_PATH."/lib/entity/Entity.php");
     
@@ -29,4 +28,3 @@ The Basic Entity is the type of Entity that is the least complex to use. However
     $bar=new Entity("Foo",$foo->getId());
     $bar->setField("name","Dog");
     $bar->delete();
-`
