@@ -10,7 +10,7 @@ Its basic member is an ID which can be either an integer or a string depending o
 
 The APIne also includes a basic Entity class which extends the entity class and provides an rich and flexible interface for any kind of simple entity.
 
-***
+-
 
 ### Basic Entity
 
@@ -69,3 +69,5 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 -
 
 ### User Defined Entity
+
+The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. The Entity interface is the basement into building user defined entities. It contains function definitions necessary for any user defined entity. It is already implemented into the AbstractEntity.
