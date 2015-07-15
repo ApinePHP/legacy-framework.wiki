@@ -32,39 +32,39 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 #### Methods
 `Entity Entity::__construct([string $table,[string $id]])`
     
-    Creates an Entity instance.
+   Creates an Entity instance.
 
 `null Entity::initialize(string $table,[string $id])`
 
-    Prepares an Entity instance for use. It is not necessary to call Entity::initialize() if you already provided a table name.
+   Prepares an Entity instance for use. It is not necessary to call `Entity::initialize()` if you already provided a table name.
 
 `string Entity::get_id()`
 
-    Return the id of the Entity.
+   Return the id of the Entity.
 
 `null Entity::set_id(string $id)`
 
-    Sets the id of the Entity.
+   Sets the id of the Entity.
 
 `string Entity::get_field(string $field_name)`
 
-    Returns the value of the specified field.
+   Returns the value of the specified field.
 
 `null Entity::set_field(string $field_name,string $value)`
 
-    Sets the value of a field.
+   Sets the value of a field.
 
 `null Entity::load()`
 
-    Loads the database entry into the entity
+   Loads the database entry into the entity
 
 `null Entity::delete()`
 
-    Deletes the entity from the database
+   Deletes the entity from the database
 
 `null Entity::save()`
 
-    Save or update the entity into the database
+   Save or update the entity into the database
 
 -
 
