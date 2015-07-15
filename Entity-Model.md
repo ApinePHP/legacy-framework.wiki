@@ -136,14 +136,14 @@ The main component of the Entity Model is the User Defined Entity which represen
 
 #### Mandatory Methods
 
-`Entity::load()`
+`EntityInterface::load()`
    
    Load data into entity 
 
-`Entity::save()`
+`EntityInterface::save()`
 
    Save entity
 
-`Entity::delete()`
+`EntityInterface::delete()`
 
    Delete entity
