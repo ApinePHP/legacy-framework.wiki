@@ -1,6 +1,5 @@
 # How to deal with Entity Model
 ## From a basic Entity to the User Defined Entity
-***
 ### Introduction
 
 On APIne, an entity is a domain representation of an entry in a database table.
