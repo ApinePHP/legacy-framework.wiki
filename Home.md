@@ -7,7 +7,7 @@ APIne is a simple to use modular MVC Framework ready for the IotT (Internet of t
 * MySQL 5
 * Apache 2
 
-The project must be set in a virtual host that must allow rewrites for the routes to work.
+The project must be set in a virtual host that allows rewrites for the routes to work.
 
 ## Framework Documentation
 * [How to deal with Entity Model](https://github.com/Youmy001/apine_framework/wiki/How-to-deal-with-Entity-Model)
