@@ -11,3 +11,4 @@ The project must be set in a virtual host that allows rewrites for the routes to
 
 ## Framework Documentation
 * [How to deal with Entity Model](https://github.com/Youmy001/apine_framework/wiki/Entity-Model)
+* [Manage Lazy Loading on User Defined Entity Models](Https://github/Youmy001/apine_framework/wiki/Entity-Lazy-Loading)
