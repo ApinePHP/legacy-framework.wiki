@@ -1,6 +1,6 @@
 # Manage Lazy Loading on User Defined Entity Models
 
-*This article requires prior knowledge of [Entity Models](https://github.com/Youmy001/apine_framework/wiki/How-to-deal-with-Entity-Model) and [Model Factories](https://github.com/Youmy001/apine_framework/wiki/Model-Factories)*
+*This article requires prior knowledge of [Entity Models](https://github.com/Youmy001/apine_framework/wiki/Entity-Model) and [Model Factories](https://github.com/Youmy001/apine_framework/wiki/Model-Factories)*
 
 The most efficient way to load data is when these are resquested or modified. This is the lazy loading pattern.
 
