@@ -20,7 +20,7 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 
 #### Usage Example
     
-    $foo=new Entity();
+    $foo=new ApineEntity();
     $foo->initialize("Foo");
     $foo->set_field("name","Cat");
     $foo->save();
@@ -30,39 +30,39 @@ The Basic Entity is the type of Entity that is the least complex to use. However
     $bar->delete();
 
 #### Methods
-`Entity Entity::__construct([string $table,[string $id]])`
+`ApineEntity ApineEntity::__construct([string $table,[string $id]])`
     
    Creates an Entity instance.
 
-`null Entity::initialize(string $table,[string $id])`
+`null ApineEntity::initialize(string $table,[string $id])`
 
    Prepares an Entity instance for use. It is not necessary to call `Entity::initialize()` if you already provided a table name.
 
-`string Entity::get_id()`
+`string ApineEntity::get_id()`
 
    Return the id of the Entity.
 
-`null Entity::set_id(string $id)`
+`null ApineEntity::set_id(string $id)`
 
    Sets the id of the Entity.
 
-`string Entity::get_field(string $field_name)`
+`string ApineEntity::get_field(string $field_name)`
 
    Returns the value of the specified field.
 
-`null Entity::set_field(string $field_name,string $value)`
+`null ApineEntity::set_field(string $field_name,string $value)`
 
    Sets the value of a field.
 
-`null Entity::load()`
+`null ApineEntity::load()`
 
    Loads the database entry into the entity
 
-`null Entity::delete()`
+`null ApineEntity::delete()`
 
    Deletes the entity from the database
 
-`null Entity::save()`
+`null ApineEntity::save()`
 
    Save or update the entity into the database
 
@@ -70,11 +70,11 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 
 ### User Defined Entity
 
-The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. In order to use the Entity Model your Model class must inherit from the [AbstractEntity](..) class and follow rules from the [EntityInterface](..). Although its is not mandatory, we recommend to implement lazy loading into user defined entities especialy if an entity has other entities as member in order to boost performances of the application.
+The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. In order to use the Entity Model your Model class must inherit from the [ApineEntityModel](..) class and follow rules from the [ApineEntityInterface](..). Although its is not mandatory, we recommend to implement lazy loading into user defined entities especialy if an entity has other entities as member in order to boost performances of the application.
 
 #### Example
 
-    class Foo extends AbsrtactEntity{
+    class Foo extends ApineEntityModel{
         private $id;
         private $name;
         
@@ -136,14 +136,14 @@ The main component of the Entity Model is the User Defined Entity which represen
 
 #### Mandatory Methods
 
-`EntityInterface::load()`
+`ApineEntityInterface::load()`
    
    Load data into entity 
 
-`EntityInterface::save()`
+`ApineEntityInterface::save()`
 
    Save entity
 
-`EntityInterface::delete()`
+`ApineEntityInterface::delete()`
 
    Delete entity
