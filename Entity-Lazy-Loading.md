@@ -24,7 +24,7 @@ It is also a good idea to defer instanciation of any member of type `ApineEntity
         return $this->avatar;
     }
 
-In the case of One to Many or Many to Many Relationships, the same applies using a concrete factory. Here the exerpt of a Article class containing a list of tags in a Many to Many Relationship
+In the case of One to Many or Many to Many Relationships, the same applies using a concrete factory. Here the excerpt of a Article class containing a list of tags in a Many to Many Relationship
 
     function get_tags(){
         if(is_null($this->tags)){
