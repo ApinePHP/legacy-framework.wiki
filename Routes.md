@@ -12,7 +12,7 @@ A route is represented by a `<route>` tag and has three childs nodes `<request>`
 - `<controller>` : **Mandatory** Destination controller name
 - `<action>` : **Mandatory** Destination action name
 
-### Exemple
+### Example
     <route args="true" argsnum=1 method="GET">
         <request>/user/([0-9]+)</request>
         <controller>user</controller>
