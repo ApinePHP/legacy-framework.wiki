@@ -11,18 +11,18 @@ The Factory Class on its own can't create anything. It only contains methods to 
 
 `Array ApineFactory::get_table_row(string $table_name, string $row_id)`
 
-  Returns a database table row from an id
+  *Deprecated* Returns a database table row from an id
 
 `int ApineFactory::set_table_row(string $table_name, Array $ar_row)`
 
-  Adds a row to a table in the database
+  *Deprecated* Adds a row to a table in the database
 
 `null ApineFactory::update_table_row(string $table_name, Array $ar_row, Array $ar_cond)`
 
-  Updates a row to a table in the database
+  *Deprecated* Updates a row to a table in the database
 
 `bool ApineFactory::removeTableRow(string $table_name, Array $ar_cond)`
 
-  Deletes a row to a table in the database
+  *Deprecated* Deletes a row to a table in the database
 
 ### User Defined Entity Factory
