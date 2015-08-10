@@ -24,5 +24,6 @@ $git clone https://github.com/Youmy001/apine_framework.git
 5. Open your browser and go to your virtual host address. APIne Framework is now ready to work.
 
 ## Framework Documentation
+* [How to Write Routes](https://github.com/Youmy001/apine_framework/wiki/Routes)
 * [How to deal with Entity Model](https://github.com/Youmy001/apine_framework/wiki/Entity-Model)
 * [Manage Lazy Loading on User Defined Entity Models](Https://github/Youmy001/apine_framework/wiki/Entity-Lazy-Loading)
