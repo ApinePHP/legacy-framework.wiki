@@ -5,7 +5,7 @@ A factory is a way to find and instantiate one or many entities from the databas
 
 ### Basic Factory
 
-The Factory Class on its own can't create anything. It only contains methods to ease database access in factories due to the lack of a generic all purpose data mapper. It is used by the `ApineFactory` class.
+The Factory Class on its own can't create anything. It only contains methods to ease database access in factories. It is used by the `ApineFactory` class.
 
 #### Methods
 
