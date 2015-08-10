@@ -15,9 +15,9 @@ The project must be set in a virtual host that allows rewrites for the routes to
 ## Installation
 
 1. Clone this project in your working directory 
-```sh
-$git clone https://github.com/Youmy001/apine_framework.git
-```
+
+    `$git clone https://github.com/Youmy001/apine_framework.git`
+
 2. Setup a virtual host for the project directory that allow rewrite rules
 3. Import `resources/apine_sql_tables.sql` into your database. This file includes the instructions to create the tables needed by the framework.
 4. Edit the `Database` section in `config.conf` to include connection to your database. Check the [wiki](https://github.com/Youmy001/apine_framework/wiki) for more informations on configuration 
