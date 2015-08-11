@@ -49,6 +49,7 @@ GET arguments are accessible with numeric indexes. POST and FILES arguments are 
 In order to sanitize inputs, it is recommended to use [`filter_var()`](http://php.net/manual/en/function.filter-var.php).
 
 ### Return a view
+More information on how to use Views is available [here](https://github.com/Youmy001/apine_framework/wiki/views).
 
 ## Loading user modules (models)
 Models put in the modules directory aren't loaded by default by the Framework for performances purpose so it is required to load these modules in order to be able to use them.
