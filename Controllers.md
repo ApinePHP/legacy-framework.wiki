@@ -24,7 +24,8 @@ The class name would be `UserController` then the file name would be `user_contr
     }
 
 ### Routes
-Controllers and their actions are by default accessible via `controller/action`. Then you can append any number of parameter to the string. This behavior can be modified with the use of [routes](https://github.com/Youmy001/apine_framework/wiki/Routes).
+Controllers and their actions are by default accessible via `controller/action`. Then you can append any number of parameter to the string. 
+> **This behavior can be modified with the use of [routes](https://github.com/Youmy001/apine_framework/wiki/Routes).**
 
 ## Actions
 An action is a method in a Controller class. Its designed to take as an optional argument inputs from the user. Its name is by used by the router with the controller name to find and execute the action from the main execution.
