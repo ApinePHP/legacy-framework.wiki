@@ -24,7 +24,8 @@ The project must be set in a virtual host that allows rewrites for the routes to
 5. Open your browser and go to your virtual host address. APIne Framework is now ready to work.
 
 ## Framework Documentation
-* [How to Write Routes](https://github.com/Youmy001/apine_framework/wiki/Routes)
 * [How to Write Controllers](https://github.com/Youmy001/apine_framework/wiki/Controllers)
+* [How to Write Views](https://github.com/Youmy001/apine_framework/wiki/views)
+* [Advanced Routing with Routes](https://github.com/Youmy001/apine_framework/wiki/Routes)
 * [How to deal with Entity Model](https://github.com/Youmy001/apine_framework/wiki/Entity-Model)
 * [Manage Lazy Loading on User Defined Entity Models](Https://github/Youmy001/apine_framework/wiki/Entity-Lazy-Loading)
