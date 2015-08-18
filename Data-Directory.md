@@ -6,7 +6,7 @@ The goal of this module is to make access to database data easier. Its gonna rep
 ## Design
 I'm currently working on a draft of the class diagram for the module. The link to the diagram is available below.
 
-https://drive.google.com/file/d/0BxBSJs8D0iFic09qUU1GalNCbjg/view?usp=sharing
+https://drive.google.com/file/d/0BxBSJs8D0iFicC11NVF0UkhkU3M
 
 ## Planned Support
 The first versions will support MySQL. The following versions will gradually include support for SQLite, PosgreSQL and SQLServer.
