@@ -7,7 +7,7 @@ A factory is a way to find and instantiate one or many entities from the databas
 
 The `ApineEntityFactory` class on its own can't create anything. It's an abstract class containning methods to be implemented by concrete factories. Because it is a abstract class, the concrete factory must extend from `ApineEntityFactory`.
 
-Concrete entities must implement these two methods :
+Concrete entities must implement these three methods :
 
 `Boolean ApineEntityFactory::is_exists_id(string $a_id)`
 
