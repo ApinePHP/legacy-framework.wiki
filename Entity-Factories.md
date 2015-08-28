@@ -27,7 +27,7 @@ Return a collection of instantiated every entries
 
         public static function is_id_exist ($entity_id) {
 
-            $id_sql = (new Database())
+            $id_sql = (new Database());
             $id_sql = $database->select("SELECT `id` FROM `apine_entities` WHERE `id`=$entity_id");
 		
             if ($id_sql) {
@@ -40,7 +40,7 @@ Return a collection of instantiated every entries
 
         public static function create_all () {
 
-            $request = (new Database())
+            $request = (new Database());
             $request = $database->select('SELECT `id` from `apine_entities`');
             $liste = new Liste();
 		
