@@ -25,7 +25,7 @@ Return a collection of instantiated every entries
 
     class SampleFactory extends ApineEntityFactory {
 
-	public static function is_id_exist ($entity_id) {
+        public static function is_id_exist ($entity_id) {
 
 		$id_sql = (new Database())
 		$id_sql = $database->select("SELECT `id` FROM `apine_entities` WHERE `id`=$entity_id");
@@ -36,9 +36,9 @@ Return a collection of instantiated every entries
 		
 		return false;
 	
-	}
+        }
 
-	public static function create_all () {
+        public static function create_all () {
 
 		$request = (new Database())
 		$request = $database->select('SELECT `id` from `apine_entities` ORDER BY `username`');
@@ -52,9 +52,9 @@ Return a collection of instantiated every entries
 		
 		return $liste;
 	
-	}
+        }
 
-	public static function create_by_id ($a_id) {
+        public static function create_by_id ($a_id) {
 		
 		$database=new Database();
 		$sql_id = $database->prepare('SELECT `id` FROM `apine_entities` WHERE `id`=?');
@@ -70,5 +70,5 @@ Return a collection of instantiated every entries
 		
 		return $return;
 	
-	}
+        }
     }
