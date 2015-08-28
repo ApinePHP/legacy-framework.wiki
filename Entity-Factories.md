@@ -41,7 +41,7 @@ Return a collection of instantiated every entries
         public static function create_all () {
 
             $request = (new Database())
-            $request = $database->select('SELECT `id` from `apine_entities` ORDER BY `username`');
+            $request = $database->select('SELECT `id` from `apine_entities`');
             $liste = new Liste();
 		
             if ($request != null && count($request) > 0) {
