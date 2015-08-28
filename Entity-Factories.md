@@ -20,3 +20,55 @@ Return an entity instantiated from the provided ID
 `Liste<ApineEntityModel> ApineEntityFactory::create_all()`
 
 Return a collection of instantiated every entries
+
+### Sample Class
+
+    class SampleFactory extends ApineEntityFactory {
+
+	public static function is_id_exist ($entity_id) {
+
+		$id_sql = (new Database())
+		$id_sql = $database->select("SELECT `id` FROM `apine_entities` WHERE `id`=$entity_id");
+		
+		if ($id_sql) {
+			return true;
+		}
+		
+		return false;
+	
+	}
+
+	public static function create_all () {
+
+		$request = (new Database())
+		$request = $database->select('SELECT `id` from `apine_entities` ORDER BY `username`');
+		$liste = new Liste();
+		
+		if ($request != null && count($request) > 0) {
+			foreach ($request as $item) {
+				$liste->add_item(new ApineEntity('apine_entities', $item['id']));
+			}
+		}
+		
+		return $liste;
+	
+	}
+
+	public static function create_by_id ($a_id) {
+		
+		$database=new Database();
+		$sql_id = $database->prepare('SELECT `id` FROM `apine_entities` WHERE `id`=?');
+		$ar_sql = $database->execute(array(
+						$a_id
+		), $sql_id);
+		
+		if ($ar_sql) {
+			$return = new ApineEntities('apine_entities', $ar_sql[0]['id']);
+		} else {
+			$return = null;
+		}
+		
+		return $return;
+	
+	}
+    }
