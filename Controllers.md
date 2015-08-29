@@ -31,7 +31,7 @@ Controllers and their actions are by default accessible via `controller/action`.
 Per example, in the example project, there is a About page. Its action is in the home controller. Its default route is `home/about`. But there is a route implying the action should also be accessible via `about`.
 
 ## Actions
-An action is a method in a Controller class. Its designed to take as an optional argument inputs from the user. Its name is by used by the router with the controller name to find and execute the action from the main execution.
+An action is a method in a Controller class. Its designed to take as an optional argument inputs from the user. Its name is used by the router with the controller name to find and execute the action.
 
     function action () {
         // Do Stuff
