@@ -8,7 +8,7 @@ This feature would add an optional entry in the application section of the confi
 
 ### Example
 
-    [application]
+    [apine-framework]
         user_class = "user/CustomUser"
 
 ### Effects
