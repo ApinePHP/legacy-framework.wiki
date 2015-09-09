@@ -4,7 +4,7 @@ Users are one of the basic features of the framework however they lack flexibili
 
 ## Configuration
 
-This feature would add an optional entry in the application section of the configuration file. This entry would contain the name of the module (name of the folder in `modules/` directory) in which the extended user and/or its extended factory is located and the class name of the extended user. The framework will then load the whole content of the folder as a core component of the framework.
+This feature would add an optional entry in the framework section of the configuration file. This entry would contain the name of the module (name of the folder in `modules/` directory) in which the extended user and/or its extended factory is located and the class name of the extended user. The framework will then load the whole content of the folder as a core component of the framework.
 
 ### Example
 
