@@ -17,9 +17,38 @@ The modules comes with six mandatory entries in the configuration file. These ar
 
 ## Basic Usage
 
-### Fetch data
+### Fetch Data
 
     $database = new Database();
-    $result = $database->select('select * from apine_users');
+    $result = $database->select('select * from apine_users where `register_date` > "2015-08"');
 
-The select returns an array with every matching rows.
+The select method returns an array with every matching rows.
+
+### Insert Data
+
+    $database = new Database();
+    $result = $database->insert("apine_users", array(
+        "username" => "Youmy001",
+        "password" => "HASHEDPASSWORD",
+        "email" => "teasdale.t@kitaiweb.ca"
+    ));
+
+The insert method requires the table name and an associative array of each field and their values. The insertion returns the id of the newly inserted row.
+
+### Update Data
+
+    $database = new Database();
+    $result = $database->update("apine_users", array(
+        "email" => "teasdale.t@kitaiweb.ca"
+    ), array("id" => 5));
+
+The update method requires three arguments : a table name, a condition associative array and an associative array with new values.
+
+### Delete Data
+
+    $database = new Database();
+    $result = $database->delete("apine_users", array(
+        "id" => 5
+    ));
+
+The row deletion requires a table name and a condition associative array. It returns `true` on success.
