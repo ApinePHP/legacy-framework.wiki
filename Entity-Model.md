@@ -62,8 +62,6 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 
    Save or update the entity into the database
 
--
-
 ## User Defined Entity
 
 The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. In order to use the Entity Model your Model class must inherit from the `ApineEntityModel` class and follow rules from the `ApineEntityInterface`. Although its is not mandatory, we recommend to implement lazy loading into user defined entities especialy if an entity has other entities as member in order to boost performances of the application.
