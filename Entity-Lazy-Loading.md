@@ -2,6 +2,8 @@ The most efficient way to load data into entities is when these data are resques
 
 > This feature requires prior knowledge of [Entity Models](https://github.com/Youmy001/apine_framework/wiki/Entity-Model) and [Model Factories](https://github.com/Youmy001/apine_framework/wiki/Model-Factories)
 
+## Basics
+
 The simplest way to activate the lazy loading is to move the call to `ApineEntityInterface::load()` to places where there are reading or writing access to your members. Through the `ApineEntityModel::loaded` member of the abstract entity it is possible to know if the mapper has already fetched  the entry from the database. So a method to get a name could look like this :
 
     function get_name(){
@@ -11,6 +13,8 @@ The simplest way to activate the lazy loading is to move the call to `ApineEntit
     
         return $this->name;
     }
+
+## For child Entities
 
 It is also a good idea to defer instanciation of any member of type `ApineEntityModel`. Instead of initializing them into the loader, it is usual to initialize them on access. The following code is an excerpt from a Profile class with a member of type Image which is an Entity Model in a One to One Relationship.
 
