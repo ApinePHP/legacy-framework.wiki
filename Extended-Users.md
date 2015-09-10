@@ -17,7 +17,7 @@ Not only the framework will load the whole module but it will also change the ou
 
 ## Usage
 
-Data for the extended entity must not be saved on the same table than the basic user (`apine_users`). It highly recommended to create a new table with an id column used linked to the user id and containing field for the extended user.
+Data for the extended entity must not be saved on the same table than the basic user (`apine_users`). It is highly recommended to create a new table with an id column linked to the user id and containing field for the extended user.
 
 ### Example
 
