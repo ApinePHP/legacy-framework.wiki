@@ -8,7 +8,7 @@ This feature would add an optional entry in the framework section of the configu
 
 ### Example
 
-    [application]
+    [runtime]
         user_class = "user/CustomUser"
 
 ### Effects
