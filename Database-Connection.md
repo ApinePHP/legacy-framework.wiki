@@ -52,3 +52,39 @@ The update method requires three arguments : a table name, a condition associati
     ));
 
 The row deletion requires a table name and a condition associative array. It returns `true` on success.
+
+## Prepared Queries
+
+In addition to support for basic operations, the Database modules has basic support for prepared queries. It uses three methods that allows to create, execute, reuse and close prepared queries.
+
+### Prepare Query
+
+The prepare method allows to create a new prepared query. Instead of returning the statement, the module returns a reference id and stores the query for later access.
+
+    $query_id = $database->prepare("select * from apine_users where `email` = ?");
+
+### Execution and reuse Query
+
+The execution method allows to execute a query from a reference id. If it is called without a reference id, the most recent query is executed.
+
+    $result = $database->execute(array("teasdale.t@kitaiweb.ca"), $query_id);
+
+### Close Query
+
+To close a query call the closeCursor method with a reference id. If it is called without a reference id, the most recent query is closed.
+
+    $database->close_cursor($query_id);
+
+## Other methods
+
+`$database->exec($query)`
+
+Allows to execute any query and get raw output from PDO.
+
+`$database->last_insert_id()`
+
+Fetch the id of the last inserted row.
+
+`$database::quote($string)`
+
+Quote a string for use in a SQL query following PDO standards.
