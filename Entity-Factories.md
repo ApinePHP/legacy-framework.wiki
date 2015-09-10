@@ -1,7 +1,6 @@
-# Build Factories for Your Entities
-*This article requires prior knowledge about [Entity Models](https://github.com/Youmy001/apine_framework/wiki/Entity-Model) and [Database Access](https://github.com/Youmy001/apine_framework/wiki/Connect-to-Database)*
-
 A factory is a way to find and instantiate one or many entities from the database. It accesses to database to fetch corresponding data and build entities. The entity instanciation is directly lent to the entities so the factory only include the required methods to find and launch instanciations.
+
+> This feature requires prior knowledge of the [Entity Model](https://github.com/Youmy001/apine_framework/wiki/Entity-Model) and [Database Access](https://github.com/Youmy001/apine_framework/wiki/Connect-to-Database)
 
 ### Factory Interface
 
