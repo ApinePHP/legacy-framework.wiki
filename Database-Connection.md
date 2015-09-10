@@ -14,3 +14,12 @@ The modules comes with six mandatory entries in the configuration file. These ar
 - `charset` : Connection encoding. We strongly recommend `utf8`
 - `username` : Database user
 - `password` : Database user's password
+
+## Basic Usage
+
+### Fetch data
+
+    $database = new Database();
+    $result = $database->select('select * from apine_users');
+
+The select returns an array with every matching rows.
