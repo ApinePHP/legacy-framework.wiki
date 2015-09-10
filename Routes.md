@@ -1,4 +1,3 @@
-## How to Write Routes
 Routes are written in the `routes.xml` file located at the root of the project's directory.
 A route is represented by a `<route>` tag and has three childs nodes `<request>`, `<controller>` and `<action>`. Routes are used by the webapp but not by the API. 
 
