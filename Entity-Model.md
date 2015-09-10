@@ -1,24 +1,20 @@
-# How to deal with Entity Model
-## From a basic Entity to the User Defined Entity
-### Introduction
+An entity is a domain representation of an entry in a database table.  The entity implements the data mapper and the factory design patterns. 
 
-On APIne, an entity is a domain representation of an entry in a database table.
+The entity module is a generic data mapper flexible enough for any type of entries. It is used to fetch data from the database and keep local changes until these are saved back to the database or deleted. It allows to seperate your business logic from database abstractions. Through the Factory pattern it is possible to extend the Entity module by offering flexibility on the finding and creating procedure.
 
-The entity implements the data mapper and the factory design patterns. The entity class is on its own a generic data mapper flexible enough for any type of entries. It is used to fetch data from the database and keep local changes until these are saved back to the database or deleted. However it is imposible to use it alone as it is only a member of the Data Access Layer(DAL), it is not the domain representation of the entry and it isn't part of your buisness logic. Through the Factory pattern it is possible to extend the DAL of the Entity by offering flexibility on the finding and creating procedure.
+> The Entity module uses the Database module. It is required to have a connection to a working database configured. It is recommended to have read about [Database Access](https://github.com/Youmy001/apine_framework/wiki/Database-Connection) beforehand.
 
-Its basic member is an ID which can be either an integer or a string depending on your database diagram. It also requires a table name in order to know where to fetch and write data. The Interface is there to standardize User Defined Entities by requiring few methods to be implemented — whose complement the data mapper design with the ability to create customized saving, deleting and loading procedures.
+> As a complement, please read about [Lazy Loading](https://github.com/Youmy001/apine_framework/wiki/Entity-Lazy-Loading) and [Entity Factories](https://github.com/Youmy001/apine_framework/wiki/Entity-Factories)
 
-The APIne also includes a basic Entity class which extends the entity class and provides an rich and flexible interface for any kind of simple entity.
+## Module Structure
 
-The Entity Model is part of the default package and is automaticaly loaded.
+Its basic member is an identifier which can be either an integer or a string depending on your database diagram. It also requires a table name in order to know where to fetch and write data. The Interface is there to standardize User Defined Entities by requiring few methods to be implemented — whose complement the data mapper design with the ability to create customized saving, deleting and loading procedures.
 
--
-
-### Basic Entity
+## Basic Entity
 
 The Basic Entity is the type of Entity that is the least complex to use. However, it is closer to a data mapper than anything else. In facts, it is a simple overlay to the data mapper class. It works directly with the data stored in the mapper which are the same as those stored in the database. It means that any of your buisness logic code will be done outside of it.
 
-#### Usage Example
+### Usage Example
     
     $foo=new ApineEntity();
     $foo->initialize("Foo");
@@ -29,7 +25,7 @@ The Basic Entity is the type of Entity that is the least complex to use. However
     $bar->set_field("name","Dog");
     $bar->delete();
 
-#### Methods
+### Methods
 `ApineEntity ApineEntity::__construct([string $table,[string $id]])`
     
    Creates an Entity instance.
@@ -68,11 +64,11 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 
 -
 
-### User Defined Entity
+## User Defined Entity
 
-The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. In order to use the Entity Model your Model class must inherit from the [ApineEntityModel](..) class and follow rules from the [ApineEntityInterface](..). Although its is not mandatory, we recommend to implement lazy loading into user defined entities especialy if an entity has other entities as member in order to boost performances of the application.
+The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. In order to use the Entity Model your Model class must inherit from the `ApineEntityModel` class and follow rules from the `ApineEntityInterface`. Although its is not mandatory, we recommend to implement lazy loading into user defined entities especialy if an entity has other entities as member in order to boost performances of the application.
 
-#### Example
+### Example
 
     class Foo extends ApineEntityModel{
         private $id;
@@ -134,7 +130,7 @@ The main component of the Entity Model is the User Defined Entity which represen
     $bar->setName("Dog");
     $bar->delete();
 
-#### Mandatory Methods
+### Mandatory Methods
 
 `ApineEntityInterface::load()`
    
