@@ -3,11 +3,6 @@
 ## The Idea
 The goal of this module is to make access to database data easier. Its gonna represent a higher level version of the current Database class. It's gonna support the five most commun request types : SELECT, INSERT, REPLACE, UPDATE and DELETE.
 
-## Design
-I'm currently working on a draft of the class diagram for the module. The link to the diagram is available below.
-
-https://drive.google.com/file/d/0BxBSJs8D0iFicC11NVF0UkhkU3M
-
 ## Planned Support
 The first versions will support MySQL. The following versions will gradually include support for SQLite, PosgreSQL and SQLServer.
 
