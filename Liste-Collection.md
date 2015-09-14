@@ -1,4 +1,4 @@
-The Liste Collection is an object oriented approach to array. It removes the need to remember many dozens of methods and the complex array syntax. It implements the `IteratorAggregate` interface. Therfore, it is travesable like an array. It is extensively used for it's ease of use with Entity Models.
+The Liste Collection is an object oriented approach to array. It removes the need to remember many dozens of methods and complex array syntax, and is travesable like an array. It is extensively used for it's ease of use with Entity Models.
 
 ## Basic Use Example
 
@@ -9,7 +9,7 @@ The Liste Collection is an object oriented approach to array. It removes the nee
     $item_entity = new ApineEntity("apine_users", 5);
     
     $liste = new Liste();
-    $liste->add_item($item_str); // Default Index Positionning, Current : 0
+    $liste->add_item($item_str); // Automatic Index Positionning, Current : 0
     $liste->add_item($item_int); // 1
     $liste->add_item($item_bool, 'bool'); // Custom Indexing. Index 'bool'
     $index_array = $liste->add_item($item_array); // add_item returns the new index. Returns 2
@@ -25,6 +25,21 @@ The Liste Collection is an object oriented approach to array. It removes the nee
     
     foreach ($liste as $index => $item) {
         // Traversing Liste collection like an array
+    }
+
+## Traversing the Collection
+
+It is possible to iterate through the collection like you would with a regular array. Using a `foreach` loop, there is no différences between a regular array
+
+    foreach ($liste as $index => $item) {
+        // Traversing collection like an array
+    }
+
+However, it is possible to use a `for` loop but it implies you only use automatic indexing.
+
+    for ($i = 0; $i < $liste->length(); $i++) {
+        $item = $liste->get_item($i);
+        // Traversing collection almost like an array
     }
 
 ## Methods
