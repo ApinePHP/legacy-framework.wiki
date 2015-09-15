@@ -5,6 +5,7 @@
     - [Controllers](https://github.com/Youmy001/apine_framework/wiki/Controllers)
     - [Views](https://github.com/Youmy001/apine_framework/wiki/Views)
 * Utilities
+    - [Cookie Helper](https://github.com/Youmy001/apine_framework/wiki/Cookie-Helper)
     - [DataDirectory](https://github.com/Youmy001/apine_framework/wiki/Data-Directory)
     - [Liste Collection](https://github.com/Youmy001/apine_framework/wiki/Liste-Collection)
 * Entity Manager
