@@ -4,15 +4,25 @@
     - [Database Connection](https://github.com/Youmy001/apine_framework/wiki/Database-Connection)
     - [Controllers](https://github.com/Youmy001/apine_framework/wiki/Controllers)
     - [Views](https://github.com/Youmy001/apine_framework/wiki/Views)
+    - Manage User Sessions (Coming Soon)
 * Utilities
     - [Configuration Reader](https://github.com/Youmy001/apine_framework/wiki/Config-Reader)
     - [Cookie Helper](https://github.com/Youmy001/apine_framework/wiki/Cookie-Helper)
     - [DataDirectory](https://github.com/Youmy001/apine_framework/wiki/Data-Directory)
     - [Liste Collection](https://github.com/Youmy001/apine_framework/wiki/Liste-Collection)
+    - Request Manager (Coming Soon)
+    - Versioning (Coming Soon)
 * Entity Manager
     - [Entity Models](https://github.com/Youmy001/apine_framework/wiki/Entity-Model)
     - [Entity Lazy Loading](https://github.com/Youmy001/apine_framework/wiki/Entity-Lazy-Loading)
     - [Entity Factories](https://github.com/Youmy001/apine_framework/wiki/Entity-Factories)
+* File Manager
+    - Access and Save File (Coming Soon)
+    - Image Methods (Coming Soon)
+* XML Manager
+    - XML Class (Coming Soon)
+    - Parser (Coming Soon)
+    - Writer (Coming Soon)
 * Advanced Topics
     - [Extended Users](https://github.com/Youmy001/apine_framework/wiki/Extended-Users)
     - [Routes](https://github.com/Youmy001/apine_framework/wiki/Routes)
