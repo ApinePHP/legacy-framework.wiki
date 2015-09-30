@@ -26,4 +26,5 @@
 * Advanced Topics
     - [Extended Users](https://github.com/Youmy001/apine_framework/wiki/Extended-Users)
     - [Routes](https://github.com/Youmy001/apine_framework/wiki/Routes)
+    - Templating (Coming Soon)
     - [Translations and Locales](https://github.com/Youmy001/apine_framework/wiki/Translations-and-locales)
