@@ -12,6 +12,8 @@ The application section is named `[application]` and contains these options:
 
 - `description` : Project description
 
+- `default_layout` : Default view layout for project
+
 ### Runtime
 
 The runtime section is named `[runtime]` and contains these options:
