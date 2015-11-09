@@ -24,6 +24,8 @@ The runtime section is named `[runtime]` and contains these options:
 
 - `encryption_key` : A custom encryption key for the encryption component. This option is generated and managed by the application. **DO NOT create, modify or delete this option**
 
+- `secure_session` : `yes` or `no`. Whether or not to use HTTPS when users are logged in.
+
 ### Date and locale
 
 The data and locale section is named `[dateformat]` and contains these options:
