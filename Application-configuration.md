@@ -18,13 +18,15 @@ The application section is named `[application]` and contains these options:
 
 The runtime section is named `[runtime]` and contains these options:
 
-- `mode` : either `development` or `production`. Modifies how the Framework manages errors and exceptions.
-
-- `user_class` : See [Extended Users](https://github.com/Youmy001/apine_framework/wiki/Extended-Users)
-
 - `encryption_key` : A custom encryption key for the encryption component. This option is generated and managed by the application. **DO NOT create, modify or delete this option**
 
+- `mode` : either `development` or `production`. Modifies how the Framework manages errors and exceptions.
+
 - `secure_session` : `yes` or `no`. Whether or not to use HTTPS when users are logged in.
+
+- `use_api` : `yes` or `no`. Determine if the RESTful API is available for use.
+
+- `user_class` : See [Extended Users](https://github.com/Youmy001/apine_framework/wiki/Extended-Users)
 
 ### Date and locale
 
@@ -48,8 +50,21 @@ The languages section is named `[languages]` and contains these options:
 The database section is named `[database]` and contains these options:
 
 - `type` : Type of PDO connection. Usually `mysql`, `pgsql`, `sqlite`, `sqlsrv` or `odcb`;
-- `host` : Host name of the server. It can be either a domain name, an IP address or a local host name.
+- `host` : Hostname of the server. It can be either a domain name, an IP address or a local host name.
 - `dbname` : Database name. Name of the database to connect to.
 - `charset` : Connection encoding. We strongly recommend `utf8`
 - `username` : Database user
 - `password` : Database user's password
+
+### Mailing
+
+The section for the primary email server is named `[mail]` and contains these options:
+
+- `host` : Hostname of the server. It can be either a domain name, an IP address or a local hostname.
+- `port` : Port to use to connect to the mailing server.
+- `protocol` : Transport protocol to use when connecting to the server. It is advisable to use `ssl` or `tls`.
+- `smtp_auth` : `0` or `1`. Defined if authentication is required to connection to the SMTP server.
+- `smtp_username` : SMTP username
+- `smtp_password` : SMTP password
+- `sender_name`: *Optional* Name to send the message as. It can be overridden during execution.
+- `sender_address`: *Optional* Email address to send the message as. It can be overridden during execution.
