@@ -1,7 +1,7 @@
 Controllers are the end point of every requests. They manipulate data inputs and update model states before returning a view filled with processed data.
 
 ## Controller
-Controllers must be located in the controllers directory in order for the router to find it and to execute its code. Each controller files must contain only one controller class. A controller class must inherit from `Controller`.
+Controllers must be located in the controllers directory in order for the router to find it and to execute its code. Each controller files must contain only one controller class. A controller class must inherit from `ApineController`.
 
 ### Naming convention
 - A controller file name is made of a name followed by "controller" in a `lower_Case` fashion;
@@ -12,7 +12,7 @@ Per example, if you are writting a controller for user management you want to na
 The class name would be `UserController` then the file name would be `user_controller.php`
 
 ### Example
-    class HomeController extends Controller{
+    class HomeController extends ApineController{
 	
         public function index(){
             $this->_view->set_title('Home');
