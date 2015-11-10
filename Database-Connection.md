@@ -19,14 +19,14 @@ The modules comes with six mandatory entries in the configuration file. These ar
 
 ### Fetch Data
 
-    $database = new Database();
+    $database = new ApineDatabase();
     $result = $database->select('select * from apine_users where `register_date` > "2015-08"');
 
 The select method returns an array with every matching rows.
 
 ### Insert Data
 
-    $database = new Database();
+    $database = new ApineDatabase();
     $result = $database->insert("apine_users", array(
         "username" => "Youmy001",
         "password" => "HASHEDPASSWORD",
@@ -37,7 +37,7 @@ The insert method requires the table name and an associative array of each field
 
 ### Update Data
 
-    $database = new Database();
+    $database = new ApineDatabase();
     $result = $database->update("apine_users", array(
         "email" => "teasdale.t@kitaiweb.ca"
     ), array("id" => 5));
@@ -46,7 +46,7 @@ The update method requires three arguments : a table name, a condition associati
 
 ### Delete Data
 
-    $database = new Database();
+    $database = new ApineDatabase();
     $result = $database->delete("apine_users", array(
         "id" => 5
     ));
