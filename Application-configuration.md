@@ -6,13 +6,13 @@ APIne Framework comes with a configuration file allowing to save configuration e
 
 The application section is named `[application]` and contains these options:
 
-- `title` : Project name
+- `author` : Project author name
 
-- `author` : Project's author name
+- `default_layout` : Default view layout for project
 
 - `description` : Project description
 
-- `default_layout` : Default view layout for project
+- `title` : Project name
 
 ### Runtime
 
@@ -32,28 +32,38 @@ The runtime section is named `[runtime]` and contains these options:
 
 The data and locale section is named `[dateformat]` and contains these options:
 
-- `timezome` : Valid PHP timezone. Please refer to the [PHP documentation](http://php.net/manual/en/timezones.php) for a complete list of available timezones.
-- `datehour` : Format for a full date with hours. See [PHP documentation](http://php.net/manual/en/function.date.php) for more détails.
 - `date` : Format for a short date. See [PHP documentation](http://php.net/manual/en/function.date.php) for more details
+
+- `datehour` : Format for a full date with hours. See [PHP documentation](http://php.net/manual/en/function.date.php) for more détails.
+
 - `hour` : Format for time. See [PHP documentation](http://php.net/manual/en/function.date.php) for more details
+
+- `timezome` : Valid PHP timezone. Please refer to the [PHP documentation](http://php.net/manual/en/timezones.php) for a complete list of available timezones.
 
 ### Languages
 
 The languages section is named `[languages]` and contains these options:
 
-- `detection` : Possible values are `yes` or `no`. Indicates if language detection must be active
-- `use_cookie` : Possible values are `yes` or `no`. If detection is active should the Framework look for a cookie.
 - `default` : A ISO 8601 language code representing the default language to use. Its translation json file must exists.
+
+- `detection` : Possible values are `yes` or `no`. Indicates if language detection must be active
+
+- `use_cookie` : Possible values are `yes` or `no`. If detection is active should the Framework look for a cookie.
 
 ### Database
 
 The database section is named `[database]` and contains these options:
 
-- `type` : Type of PDO connection. Usually `mysql`, `pgsql`, `sqlite`, `sqlsrv` or `odcb`;
+- `type` : Type of PDO connection. Usually `mysql`, `pgsql`, `sqlite`, `sqlsrv` or `odcb`
+
 - `host` : Hostname of the server. It can be either a domain name, an IP address or a local host name.
+
 - `dbname` : Database name. Name of the database to connect to.
+
 - `charset` : Connection encoding. We strongly recommend `utf8`
+
 - `username` : Database user
+
 - `password` : Database user's password
 
 ### Mailing
@@ -61,10 +71,17 @@ The database section is named `[database]` and contains these options:
 The section for the primary email server is named `[mail]` and contains these options:
 
 - `host` : Hostname of the server. It can be either a domain name, an IP address or a local hostname.
+
 - `port` : Port to use to connect to the mailing server.
+
 - `protocol` : Transport protocol to use when connecting to the server. It is advisable to use `ssl` or `tls`.
+
 - `smtp_auth` : `0` or `1`. Defined if authentication is required to connection to the SMTP server.
+
 - `smtp_username` : SMTP username
+
 - `smtp_password` : SMTP password
+
 - `sender_name`: *Optional* Name to send the message as. It can be overridden during execution.
+
 - `sender_address`: *Optional* Email address to send the message as. It can be overridden during execution.
