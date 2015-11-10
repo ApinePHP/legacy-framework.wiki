@@ -10,7 +10,7 @@
     - [Cookie Helper](https://github.com/Youmy001/apine_framework/wiki/Cookie-Helper)
     - [DataDirectory](https://github.com/Youmy001/apine_framework/wiki/Data-Directory)
     - [Collections](https://github.com/Youmy001/apine_framework/wiki/Collections)
-    - Request Manager (Coming Soon)
+    - [Request Manager](https://github.com/Youmy001/apine_framework/wiki/Request)
     - Versioning (Coming Soon)
 * Entity Manager
     - [Entity Models](https://github.com/Youmy001/apine_framework/wiki/Entity-Model)
