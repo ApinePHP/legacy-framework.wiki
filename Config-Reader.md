@@ -4,5 +4,5 @@ The Configuration Reader allows to access the configuration from inside the proj
 
 ## Example
 
-    $config_value = Config::get('runtime', 'mode'); // [runtime][mode] returns "devellopment" by default
-    Config::set('runtime','mode','production'); // Set [runtime][mode] to "production"
+    $config_value = ApineConfig::get('runtime', 'mode'); // [runtime][mode] returns "development" by default
+    ApineConfig::set('runtime', 'mode', 'production'); // Set [runtime][mode] to "production"
