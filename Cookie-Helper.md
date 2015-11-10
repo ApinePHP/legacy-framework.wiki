@@ -2,11 +2,11 @@ The Cookie Helper allows to easily read and write browser cookies. It is a stati
 
 ## Example
 
-    $cookie = Cookie::get('language'); // Fetch the value of cookie named 'language'
-                                       // The cookie does not exist yet
+    $cookie = ApineCookie::get('language'); // Fetch the value of cookie named 'language'
+                                            // The cookie does not exist yet
     
     if ($cookie == null) {
         // If the cookie does not exists
         // Create a new cookie
-        $cookie = Cookie::set('language', ApineTranslator::language()->code);
+        $cookie = ApineCookie::set('language', ApineAppTranslator::language()->code);
     }
