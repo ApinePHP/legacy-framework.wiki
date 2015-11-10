@@ -1,4 +1,4 @@
-The Liste Collection is an object oriented approach to array. It removes the need to remember many dozens of methods and complex array syntax, and is travesable like an array. It is extensively used for it's ease of use with Entity Models.
+The Collection is an object oriented approach to array. It removes the need to remember many dozens of methods and complex array syntax, and is travesable like an array. It is extensively used for it's ease of use with Entity Models.
 
 ## Basic Use Example
 
@@ -8,7 +8,7 @@ The Liste Collection is an object oriented approach to array. It removes the nee
     $item_array = array(0, 2, 4, 6, ,8);
     $item_entity = new ApineEntity("apine_users", 5);
     
-    $liste = new Liste();
+    $liste = new ApineCollection();
     $liste->add_item($item_str); // Automatic Index Positionning, Current : 0
     $liste->add_item($item_int); // 1
     $liste->add_item($item_bool, 'bool'); // Custom Indexing. Index 'bool'
@@ -24,12 +24,12 @@ The Liste Collection is an object oriented approach to array. It removes the nee
     $length = $liste->length(); // Returns the number of items in the collection
     
     foreach ($liste as $index => $item) {
-        // Traversing Liste collection like an array
+        // Traversing the collection like an array
     }
 
 ## Traversing the Collection
 
-It is possible to iterate through the collection like you would with a regular array. Using a `foreach` loop, there is no différences between a regular array
+It is possible to iterate through the collection like you would with a regular array. Using a `foreach` loop, there is no differences between a regular array
 
     foreach ($liste as $index => $item) {
         // Traversing collection like an array
@@ -92,6 +92,6 @@ Verify if key exists in the collection
 
 Verify if value exists in the collection
 
-##### `get_iterator() : ListeIterator`
+##### `get_iterator() : ApineCollectionIterator`
 
 Return external iterator for the collection. Implementation from the `IteratorAggregate` interface.
