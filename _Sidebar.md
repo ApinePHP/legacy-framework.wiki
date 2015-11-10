@@ -9,7 +9,7 @@
     - [Configuration Reader](https://github.com/Youmy001/apine_framework/wiki/Config-Reader)
     - [Cookie Helper](https://github.com/Youmy001/apine_framework/wiki/Cookie-Helper)
     - [DataDirectory](https://github.com/Youmy001/apine_framework/wiki/Data-Directory)
-    - [Liste Collection](https://github.com/Youmy001/apine_framework/wiki/Liste-Collection)
+    - [Collections](https://github.com/Youmy001/apine_framework/wiki/Collections)
     - Request Manager (Coming Soon)
     - Versioning (Coming Soon)
 * Entity Manager
