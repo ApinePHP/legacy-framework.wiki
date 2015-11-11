@@ -24,6 +24,8 @@ The runtime section is named `[runtime]` and contains these options:
 
 - `secure_session` : `yes` or `no`. Whether or not to use HTTPS when users are logged in.
 
+- `token_lifespan` : Lifespan of a API token in seconds. `600` (10 minutes) by default.
+
 - `use_api` : `yes` or `no`. Determine if the RESTful API is available for use.
 
 - `user_class` : See [Extended Users](https://github.com/Youmy001/apine_framework/wiki/Extended-Users)
