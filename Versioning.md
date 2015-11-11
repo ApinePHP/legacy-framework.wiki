@@ -1,0 +1,1 @@
+An application built around the APIne Framework as two version numbers. There's a version number for the framework itself and one for the application. The application version number is in the `VERSION` file located on the root of the project.
