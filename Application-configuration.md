@@ -1,4 +1,6 @@
-APIne Framework comes with a configuration file allowing to save configuration entries for the Framework to work properly. It is actively used by most core components and by some extentions. The file is named `config.ini` and is located at the root of the project's directory. This files must be accessible with reading and writting permissions enabled.
+APIne Framework requires a configuration file allowing to save configuration entries for the Framework to work properly. It is actively used by most core components. The file must be named `config.ini` and located at the root of the project's directory. This files must be accessible with reading and writing permissions enabled.
+
+> A Sample file is provided it is named `sample_config.ini`
 
 ## Available configurations per sections
 
@@ -28,6 +30,8 @@ The runtime section is named `[runtime]` and contains these options:
 
 - `use_api` : `yes` or `no`. Determine if the RESTful API is available for use.
 
+- `use_https` : `yes` or `no`. Whether or not to allow HTTPS protocol. If set to `no`, `secure_session` won't have any effect.
+
 - `user_class` : See [Extended Users](https://github.com/Youmy001/apine_framework/wiki/Extended-Users)
 
 ### Date and locale
@@ -40,7 +44,7 @@ The data and locale section is named `[dateformat]` and contains these options:
 
 - `hour` : Format for time. See [PHP documentation](http://php.net/manual/en/function.date.php) for more details
 
-- `timezome` : Valid PHP timezone. Please refer to the [PHP documentation](http://php.net/manual/en/timezones.php) for a complete list of available timezones.
+- `timezome` : Valid PHP timezone. Please refer to the [PHP documentation](http://php.net/manual/en/timezones.php) for a complete list of available timezones. It is used as a fallback when the framework cannot find a timezone for the remote address.
 
 ### Languages
 
