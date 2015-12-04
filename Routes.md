@@ -4,7 +4,7 @@ A route is represented by a `<route>` tag and has three childs nodes `<request>`
 ## Attributes
 
 - `args="true|false"` : **_Mandatory_** Does the router has to look for arguments in the query string;
-- `argsnum=number` : *Optional* How many arguments are there in the query string. It is set to 1 per default;
+- `argsnum=number` : *Optional* How many arguments are there in the query string;
 - `method="GET|POST|DELETE|PUT"` : **_Mandatory_** Which request method does this route accept.
 
 ## Child nodes
