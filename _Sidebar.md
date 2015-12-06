@@ -4,13 +4,14 @@
     - [Database Connection](https://github.com/Youmy001/apine_framework/wiki/Database-Connection)
     - [Controllers](https://github.com/Youmy001/apine_framework/wiki/Controllers)
     - [Views](https://github.com/Youmy001/apine_framework/wiki/Views)
-    - Manage User Sessions (Coming Soon)
+    - How to use the api (Coming Soon)
 * Utilities
     - [Configuration Reader](https://github.com/Youmy001/apine_framework/wiki/Config-Reader)
     - [Cookie Helper](https://github.com/Youmy001/apine_framework/wiki/Cookie-Helper)
     - [DataDirectory](https://github.com/Youmy001/apine_framework/wiki/Data-Directory)
     - [Collections](https://github.com/Youmy001/apine_framework/wiki/Collections)
     - [Request Manager](https://github.com/Youmy001/apine_framework/wiki/Request)
+    - User Sessions (Coming Soon)
     - [Versioning](https://github.com/Youmy001/apine_framework/wiki/Versioning)
 * Entity Manager
     - [Entity Models](https://github.com/Youmy001/apine_framework/wiki/Entity-Model)
