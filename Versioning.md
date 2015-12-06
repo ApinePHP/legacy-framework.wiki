@@ -6,5 +6,8 @@ The `ApineVersion` class allows to fetch version numbers for both the framework 
 
 ### Exemple
 
-    $kernel_version = ApineVersion::framework(); // Fetch the version of the framework
-    $application_version = ApineVersion::application(); // Fetch the version of the application
+    // Fetch the version of the framework
+    $kernel_version = ApineVersion::framework();
+    
+    // Fetch the version of the application
+    $application_version = ApineVersion::application();
