@@ -23,7 +23,10 @@ The project must be set in a virtual host that allows rewrites for the routes to
 3. Import `resources/apine_sql_tables.sql` into your database. This file includes the instructions to create the tables needed by the framework.
 4. Create a copy of `sample_config.ini` named `config.ini`.
 5. Edit the `Database` section in `config.ini` to include connection to your database. Check the [wiki](https://github.com/Youmy001/apine_framework/wiki/Database-Connection) for more informations on configuration.
-6. Install composer depandancies with the following command : `$ php composer.phar install`
+6. Install composer depandancies with the following command : 
+
+    `$ php composer.phar install`
+
 7. Open your browser and go to your virtual host address. APIne Framework is now ready to work.
 
 ## Framework Documentation
