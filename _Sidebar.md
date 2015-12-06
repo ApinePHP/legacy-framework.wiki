@@ -11,7 +11,7 @@
     - [DataDirectory](https://github.com/Youmy001/apine_framework/wiki/Data-Directory)
     - [Collections](https://github.com/Youmy001/apine_framework/wiki/Collections)
     - [Request Manager](https://github.com/Youmy001/apine_framework/wiki/Request)
-    - Versioning (Coming Soon)
+    - [Versioning](https://github.com/Youmy001/apine_framework/wiki/Versioning)
 * Entity Manager
     - [Entity Models](https://github.com/Youmy001/apine_framework/wiki/Entity-Model)
     - [Entity Lazy Loading](https://github.com/Youmy001/apine_framework/wiki/Entity-Lazy-Loading)
