@@ -56,6 +56,10 @@ Checks if the request is made through the HTTPS protocol
 
 Checks if the request is made to the API
 
+**`static is_ajax() : bool`**
+
+Cjecks if the request is made from a ajax client
+
 ### Get User Inputs
 
 **`static get() : array`**
