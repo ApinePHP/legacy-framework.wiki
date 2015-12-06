@@ -11,3 +11,14 @@ The `ApineVersion` class allows to fetch version numbers for both the framework 
     
     // Fetch the version of the application
     $application_version = ApineVersion::application();
+
+## Version Number Format
+
+The format allowed by `ApineVersion` follows semantic versioning. Look the following link for more information on semantic versioning : [http://semver.org/](http://semver.org/)
+
+## Module Version
+
+It is also possible to apply a version number to a module in the modules folder. Create a file named `VERSION` in the folder of the said module and write a valid version number inside the file. The version number will be accessible from the `module` method of the `ApineVersion` class.
+
+    // Fetch the version of a module
+    $module_version = ApineVersion::module('user');
