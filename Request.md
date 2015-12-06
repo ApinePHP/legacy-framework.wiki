@@ -58,7 +58,7 @@ Checks if the request is made to the API
 
 **`static is_ajax() : bool`**
 
-Cjecks if the request is made from a ajax client
+Checks if the request is made from a ajax client
 
 ### Get User Inputs
 
