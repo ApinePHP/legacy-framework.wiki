@@ -2,7 +2,7 @@ As of release v1.0, it is possible to use either XML or JSON to write routes, JS
 
 ## Configuration option
 
-It is possible to use either XML or JSON in APIne v1.0. By default, the framework will attempt to use JSON and will automatically export the content XML file if the JSON file is not found. To change that behavior, you can add or modify the `route_format` in the `runtime` section of the configuration and set it to either `json` or `xml`.y
+It is possible to use either XML or JSON in APIne v1.0. By default, the framework will attempt to use JSON and will automatically export the content XML file if the JSON file is not found. To change that behavior, you can add or modify the `route_format` in the `runtime` section of the configuration and set it to either `json` or `xml`.
 
 ## JSON
 
@@ -14,6 +14,21 @@ Routes are written in the `routes.json` file located at the rout of the project'
 - `argsnum` : `integer` *Optional* How many arguments are there in the query string;
 - `controller` : **_Mandatory_** Destination controller name;
 - `action` : **_Mandatory_** Destination action name;
+
+### Example
+
+    "/user/([0-9]+)" : {
+        "GET" : {
+            "args": true,
+            "controller": "user",
+            "action": "profile"
+        },
+        "POST" : {
+            "args": true,
+            "controller": "user",
+            "action": "save"
+        }
+    }
 
 ## XML Routes
 
