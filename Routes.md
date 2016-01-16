@@ -10,7 +10,7 @@ Routes are written in the `routes.json` file located at the rout of the project'
 
 ### Attributes
 
-- `args` : `boolean true|false`**_Mandatory_** Does the router has to look for arguments in the query string;
+- `args` : `true` or `false` **_Mandatory_** Does the router has to look for arguments in the query string;
 - `argsnum` : `integer` *Optional* How many arguments are there in the query string;
 - `controller` : **_Mandatory_** Destination controller name;
 - `action` : **_Mandatory_** Destination action name;
