@@ -24,6 +24,8 @@ The runtime section is named `[runtime]` and contains these options:
 
 - `mode` : either `development` or `production`. Modifies how the Framework manages errors and exceptions.
 
+- `route_format` : `json` or `xml`. Which route format to use. If the option is missing, the framework automatically create a json file for routes and set the option to `json`. See [Routes](https://github.com/Youmy001/apine_framework/wiki/Routes).
+
 - `secure_session` : `yes` or `no`. Whether or not to use HTTPS when users are logged in.
 
 - `token_lifespan` : Lifespan of a API token in seconds. `600` (10 minutes) by default.
