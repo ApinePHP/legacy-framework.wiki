@@ -36,6 +36,8 @@ The runtime section is named `[runtime]` and contains these options:
 
 - `user_class` : See [Extended Users](https://github.com/Youmy001/apine_framework/wiki/Extended-Users)
 
+- `webroot` : Path to the APIne application from the webroot
+
 ### Date and locale
 
 The data and locale section is named `[dateformat]` and contains these options:
