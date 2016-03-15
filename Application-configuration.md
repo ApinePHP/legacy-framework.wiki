@@ -28,9 +28,13 @@ The runtime section is named `[runtime]` and contains these options:
 
 - `secure_session` : `yes` or `no`. Whether or not to use HTTPS when users are logged in.
 
+- `session_lifespan` : Lifespan of a web session in seconds. `7200` (24 hours) by default.
+
 - `token_lifespan` : Lifespan of a API token in seconds. `600` (10 minutes) by default.
 
 - `use_api` : `yes` or `no`. Determine if the RESTful API is available for use.
+
+- `use_composer` : `yes` or `no`. Determine if the framework should load Composer
 
 - `use_https` : `yes` or `no`. Whether or not to allow HTTPS protocol. If set to `no`, `secure_session` won't have any effect.
 
@@ -44,7 +48,7 @@ The data and locale section is named `[dateformat]` and contains these options:
 
 - `date` : Format for a short date. See [PHP documentation](http://php.net/manual/en/function.date.php) for more details
 
-- `datehour` : Format for a full date with hours. See [PHP documentation](http://php.net/manual/en/function.date.php) for more détails.
+- `datehour` : Format for a full date with hours. See [PHP documentation](http://php.net/manual/en/function.date.php) for more details.
 
 - `hour` : Format for time. See [PHP documentation](http://php.net/manual/en/function.date.php) for more details
 
