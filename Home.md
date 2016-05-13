@@ -1,4 +1,4 @@
-![](http://i.imgur.com/6vRpbl5.png)
+![](http://i.imgur.com/LW2VRRV.png)
 # About APIne Framework
 
 APIne is a simple to use modular MVC Framework ready for the IoT (Internet of Things). It intends to be a general purpose framework and API providing session management, authentication, routing, and database abstraction without including useless tools. APIne lets you work without imposing too much. Using APIne, developers can then focus on writing important features.
