@@ -1,14 +1,21 @@
 The Collection is an object oriented approach to array. It removes the need to remember many dozens of methods and complex array syntax, and is travesable like an array. It is extensively used for it's ease of use with Entity Models.
 
+The class is named `Collection` and is part of the `Core` module.
+
 ## Basic Use Example
 
+    use Apine\Core\Collection;
+    use Apine\Entity\BasicEntity;
+    
+    ...
+    
     $item_str = "Hello World!";
     $item_int = 404;
     $item_bool = false;
     $item_array = array(0, 2, 4, 6, ,8);
-    $item_entity = new ApineEntity("apine_users", 5);
+    $item_entity = new BasicEntity("apine_users", 5);
     
-    $liste = new ApineCollection();
+    $liste = new Collection();
     $liste->add_item($item_str); // Automatic Index Positionning, Current : 0
     $liste->add_item($item_int); // 1
     $liste->add_item($item_bool, 'bool'); // Custom Indexing. Index 'bool'
@@ -92,6 +99,6 @@ Verify if key exists in the collection
 
 Verify if value exists in the collection
 
-##### `get_iterator() : ApineCollectionIterator`
+##### `get_iterator() : CollectionIterator`
 
 Return external iterator for the collection. Implementation from the `IteratorAggregate` interface.

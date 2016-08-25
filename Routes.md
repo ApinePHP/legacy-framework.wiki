@@ -1,4 +1,6 @@
-As of release v1.0, it is possible to use either XML or JSON to write routes, JSON being the new default. On older installations of APIne, when migrating to v1.0 the content of the older `routes.xml` file will be automatically exported to a JSON file and a new entry in the configuration file will be written. Routes are used by the web app but not by the API. 
+As of release v1.0, it is possible to use either XML or JSON to write routes, JSON being the new default. On older installations of APIne, when migrating to v1.0 the content of the older `routes.xml` file will be automatically exported to a JSON file and a new entry in the configuration file will be written. Routes are used by the web app but not by the API.
+
+> As of release v1.1, the use of XML route configuration is deprecated.
 
 ## Configuration option
 

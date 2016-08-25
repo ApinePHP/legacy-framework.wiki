@@ -6,12 +6,12 @@ APIne is a simple to use modular MVC Framework ready for the IoT (Internet of Th
 APIne is a two-in-one type of framework. It is able to be a website or a web service. A single APIne installation can even manage both at the same time – being both a website and a web service.
 
 ## Framework Documentation
-* [Database Connection](https://github.com/Youmy001/apine_framework/wiki/Database-Connection)
-* [Advanced Routing](https://github.com/Youmy001/apine_framework/wiki/Routes)
-* [MVC Controllers](https://github.com/Youmy001/apine_framework/wiki/Controllers)
-* [MVC Views](https://github.com/Youmy001/apine_framework/wiki/views)
-* [Entity Models](https://github.com/Youmy001/apine_framework/wiki/Entity-Model)
-* [Lazy Loading on Entity Models](https://github/Youmy001/apine_framework/wiki/Entity-Lazy-Loading)
-* [Entity Factories](https://github.com/Youmy001/apine_framework/wiki/Entity-Factories)
-* [Extend Users](https://github.com/Youmy001/apine_framework/wiki/Extended-Users)
-* [Translations & Locales](https://github.com/Youmy001/apine_framework/wiki/Translations-and-locales)
+* [Database Connection](https://github.com/Youmy001/apine-framework/wiki/Database-Connection)
+* [Advanced Routing](https://github.com/Youmy001/apine-framework/wiki/Routes)
+* [MVC Controllers](https://github.com/Youmy001/apine-framework/wiki/Controllers)
+* [MVC Views](https://github.com/Youmy001/apine-framework/wiki/views)
+* [Entity Models](https://github.com/Youmy001/apine-framework/wiki/Entity-Model)
+* [Lazy Loading on Entity Models](https://github/Youmy001/apine-framework/wiki/Entity-Lazy-Loading)
+* [Entity Factories](https://github.com/Youmy001/apine-framework/wiki/Entity-Factories)
+* [Extend Users](https://github.com/Youmy001/apine-framework/wiki/Extended-Users)
+* [Translations & Locales](https://github.com/Youmy001/apine-framework/wiki/Translations-and-locales)

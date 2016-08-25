@@ -1,4 +1,4 @@
-An entity is a domain representation of an entry in a database table.  The entity implements the data mapper and the factory design patterns. 
+An entity is a domain representation of an entry in a database table. The entity implements the data mapper and the factory design patterns. 
 
 The entity module is a generic data mapper flexible enough for any type of entries. It is used to fetch data from the database and keep local changes until these are saved back to the database or deleted. It allows to seperate your business logic from database abstractions. Through the Factory pattern it is possible to extend the Entity module by offering flexibility on the finding and creating procedure.
 
@@ -16,59 +16,64 @@ The Basic Entity is the type of Entity that is the least complex to use. However
 
 ### Usage Example
     
-    $foo=new ApineEntity();
+    use Apine\Entity\BasicEntity;
+    
+    $foo=new BasicEntity();
     $foo->initialize("Foo");
     $foo->set_field("name","Cat");
     $foo->save();
     
-    $bar=new Entity("Foo",$foo->get_id());
+    $bar=new BasicEntity("Foo",$foo->get_id());
     $bar->set_field("name","Dog");
     $bar->delete();
 
 ### Methods
-`ApineEntity ApineEntity::__construct([string $table,[string $id]])`
+
+##### `__construct([string $table,[string $id]]) : null`
     
-   Creates an Entity instance.
+Creates an Entity instance.
 
-`null ApineEntity::initialize(string $table,[string $id])`
+##### `initialize(string $table,[string $id]) : null`
 
-   Prepares an Entity instance for use. It is not necessary to call `Entity::initialize()` if you already provided a table name.
+Prepares an Entity instance for use. It is not necessary to call `initialize()` if you already provided a table name.
 
-`string ApineEntity::get_id()`
+##### `get_id() : string`
 
-   Return the id of the Entity.
+Return the id of the Entity.
 
-`null ApineEntity::set_id(string $id)`
+##### `set_id(string $id) : null`
 
-   Sets the id of the Entity.
+Sets the id of the Entity.
 
-`string ApineEntity::get_field(string $field_name)`
+##### `get_field(string $field_name) : string`
 
-   Returns the value of the specified field.
+Returns the value of the specified field.
 
-`null ApineEntity::set_field(string $field_name,string $value)`
+##### `set_field(string $field_name,string $value) : null`
 
-   Sets the value of a field.
+Sets the value of a field.
 
-`null ApineEntity::load()`
+##### `load() : null`
 
-   Loads the database entry into the entity
+Loads the database entry into the entity
 
-`null ApineEntity::delete()`
+##### `delete() : null`
 
-   Deletes the entity from the database
+Deletes the entity from the database
 
-`null ApineEntity::save()`
+##### `save() : null`
 
-   Save or update the entity into the database
+Save or update the entity into the database
 
 ## User Defined Entity
 
-The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. In order to use the Entity Model your Model class must inherit from the `ApineEntityModel` class and follow rules from the `ApineEntityInterface`. Although its is not mandatory, we recommend to implement lazy loading into user defined entities especialy if an entity has other entities as member in order to boost performances of the application.
+The main component of the Entity Model is the User Defined Entity which represents the most efficient and flexible way to use Entity. In order to use the Entity Model your Model class must inherit from the `EntityModel` class and follow rules from the `EntityInterface`. Although its is not mandatory, we recommend to implement lazy loading into user defined entities especialy if an entity has other entities as member in order to boost performances of the application.
 
 ### Example
 
-    class Foo extends ApineEntityModel{
+    use Apine\Entity\EntityModel;
+    
+    class Foo extends Apine\Entity\EntityModel{
         private $id;
         private $name;
         
@@ -128,16 +133,16 @@ The main component of the Entity Model is the User Defined Entity which represen
     $bar->setName("Dog");
     $bar->delete();
 
-### Mandatory Methods
+### Mandatory Inherited Abstract Methods
 
-`ApineEntityInterface::load()`
+##### `EntityInterface::load()`
    
-   Load data into entity 
+Load data into entity 
 
-`ApineEntityInterface::save()`
+##### `EntityInterface::save()`
 
-   Save entity
+Save entity
 
-`ApineEntityInterface::delete()`
+##### `EntityInterface::delete()`
 
-   Delete entity
+Delete entity

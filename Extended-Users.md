@@ -19,60 +19,52 @@ Data for the extended entity must not be saved on the same table than the basic 
 
 ### Example
 
-    class CustomUser extends ApineUser {
+    class CustomUser extends Apine\User\User {
+    
+    		pritave $address;
          
-         private $extended_entity;
-         
-         public function __construct ($a_id=null) {
-             
-             parent::__construct ($a_id);
-             $this->extended_entity = new ApineEntity ('custom_users', $a_id);
-             
-         }
-         
-         public function get_property () {
+         public function get_address () {
              
              if ($this->loaded == 0) { 
                  $this->load(); 
              } 
              
-             return $this->extended_entity->get_field('property');
+             return $this->address;
              
          }
          
-         public function set_property ($a_value) {
+         public function set_address ($a_value) {
              
              if ($this->loaded == 0) { 
                  $this->load(); 
              } 
              
-             $this->extended_entity->set_field('property', $a_value);
+             $this->set_property('address', $a_value);
              
          }
          
-         public function save () {
-             
-             parent::save();
-             $this->extended_entity->save();
-             
-         }
+         public function load () {
          
-         public function delete () {
-             
-             $this->extended_entity->delete();
-             parent::delete();
-             
+				if (!is_null($this->id)) {
+					if ($this->loaded != 1) {
+						parent::load();
+					}
+					
+					$this->address = $this->get_property('address');
+					
+				}
+			
          }
          
     }
 
 ## Extended Factories
 
-Create a new factory extending `ApineUserFactorty` then add you own methods to it for you to use. On the other hand, the Framework will still use the default factory.
+Create a new factory extending `Apine\User\Factory\UserFactory` then add you own methods to it for you to use. On the other hand, the Framework will still use the default factory.
 
 ### Example
 
-    class CustomUserFactory extends ApineUserFactory {
+    class CustomUserFactory extends Apine\User\Factory\UserFactory {
          
          // Have fun with your own custom factory methods
          
