@@ -1,6 +1,6 @@
 * [Introduction](https://github.com/Youmy001/apine-framework/wiki)
 * Getting Started
-    - [Requirements & Installation](https://github/Youmy001/apine-framework/wiki/Installation)
+    - [Requirements & Installation](https://github.com/Youmy001/apine-framework/wiki/Installation)
     - [Application Configuration](https://github.com/Youmy001/apine-framework/wiki/Application-configuration)
     - [Database Connection](https://github.com/Youmy001/apine-framework/wiki/Database-Connection)
     - [How to use Controllers](https://github.com/Youmy001/apine-framework/wiki/How-To-Use-Controllers)
