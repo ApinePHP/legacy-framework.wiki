@@ -1,4 +1,4 @@
-Controllers are the end point of every requests. They manipulate data inputs and update model states before returning a view filled with processed data. For more documentation about Controllers, check the section about the [MVC module].
+Controllers are the end point of every requests. They manipulate data inputs and update model states before returning a view filled with processed data. For more documentation about Controllers, check the section about the MVC module (Coming Soon).
 
 Controllers must be located in the `controllers` directory in order for the router to find it and to execute its code. Each controller files must contain only one controller class. A controller class must inherit from `\Apine\MVC\Controller`. Controllers are part of the namespace `\Apine\Controllers\User`.
 

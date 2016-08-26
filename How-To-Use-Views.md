@@ -5,7 +5,7 @@ Views represents the response to a request made by the client. They contain the 
 - JSON Views : These views are represented as JSON arrays;
 - File Views : These views files from the file system.
 
-The most useful type is the HTML view as it represent a html document to display in the clients browser. This page focuses on basic features and HTML views. For more documentation about each types of Views, check the section about the [MVC module].
+The most useful type is the HTML view as it represent a html document to display in the clients browser. This page focuses on basic features and HTML views. For more documentation about each types of Views, check the section about the MVC module (Coming Soon).
 
 ## Headers
 
