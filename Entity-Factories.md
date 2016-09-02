@@ -4,7 +4,7 @@ A factory is a way to find and instantiate one or many entities from the databas
 
 ## Factory Interface
 
-The `Apine\Entity\EntityFactoryInterface` contains the list of the methods factories need to implement.
+The `EntityFactoryInterface` interface contains the list of the methods factories need to implement.
 
 Entity Factories must implement these three methods :
 
@@ -16,7 +16,7 @@ Return an entity instantiated from the provided ID
 
 Return a collection of instantiated every entries
 
-### Sample Factory
+## Sample Factory
 
     use Apine\Entity\EntityFactoryInterface;
     use Apine\Core\Database;

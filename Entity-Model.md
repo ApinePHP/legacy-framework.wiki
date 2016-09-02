@@ -73,7 +73,7 @@ The main component of the Entity Model is the User Defined Entity which represen
 
     use Apine\Entity\EntityModel;
     
-    class Foo extends Apine\Entity\EntityModel{
+    class Foo extends EntityModel{
         private $id;
         private $name;
         

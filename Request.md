@@ -1,13 +1,11 @@
 The Request Utility is a object-oriented representation of the current http request and user inputs. It is used to get information about the current http request in a concise and comprehensible way. It acts as a facade for both PHP superarrays. It even executes some pre-validation on inputs.
 
-The class is named `Request` and is part of the `Core` module.
+To access the request utility, you must import the `Request` class from the `Core` module.
+
+    use Apine\Core\Request;
 
 ## Usage Example
 
-    use Apine\Core\Request;
-    
-    ...
-    
     if (!Request::is_api_call()) {
         if (!empty(Request::get()['request']) && Request::get()['request'] != '/') {
             $request = Request::get()['request'];

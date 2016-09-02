@@ -1,12 +1,16 @@
 The Configuration utility allow to save configuration information to external files. It automates the validation and the writing process which makes it a great alternative to manual parsing and writing of configuration files.
 
-The configuration utility support the [INI file format](https://en.wikipedia.org/wiki/INI_file) with sections to store data. The class for the configuration utility is named `Config` and is part of the `Core` module.
+The configuration utility support the [INI file format](https://en.wikipedia.org/wiki/INI_file) with sections to store data.
 
 ## Usage
 
+To access the configuration utility, you must import the `Config` class from the `Core` module.
+
+    use Apine\Core\Config;
+
 The constructor of the class requires one argument which is the path to the configuration file.The constructor of the class requires one argument which is the path to the configuration file.
 
-    $config = new Apine\Core\Config(‘config.ini’);
+    $config = new Config(‘config.ini’);
 
 To read a value from the config, use the `get` method. 
 

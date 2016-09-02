@@ -2,23 +2,25 @@ An application built around the APIne Framework as two version numbers. There's 
 
 ## Access version numbers
 
-The `Apine\Core\Version` class allows to fetch version numbers for both the framework and the application
+The Versionning Utility allows to fetch version numbers for both the framework and the application. Add the following line to the import declarations to access the utility.
 
-### Exemple
+    use Apine\Core\Version;
+
+### Example
 
     // Fetch the version of the framework
-    $kernel_version = Apine\Core\Version::framework();
+    $kernel_version = Version::framework();
     
     // Fetch the version of the application
-    $application_version = Apine\Core\Version::application();
+    $application_version = Version::application();
 
 ## Version Number Format
 
-The format allowed by `Apine\Core\Version` follows semantic versioning. Look the following link for more information on semantic versioning : [http://semver.org/](http://semver.org/)
+The format allowed by the utility follows semantic versioning. Look the following link for more information on semantic versioning : [http://semver.org/](http://semver.org/)
 
 ## Module Version
 
 It is also possible to apply a version number to a module in the modules folder. Create a file named `VERSION` in the folder of the said module and write a valid version number inside the file. The version number will be accessible from the `module` method of the `Apine\Core\Version` class.
 
     // Fetch the version of a module
-    $module_version = Apine\Core\Version::module('user');
+    $module_version = Version::module('user');

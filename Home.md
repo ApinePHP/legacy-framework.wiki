@@ -5,6 +5,12 @@ APIne is a simple to use modular MVC Framework ready for the IoT (Internet of Th
 
 APIne is a two-in-one type of framework. It is able to be a website or a web service. A single APIne installation can even manage both at the same time – being both a website and a web service.
 
+## What is MVC?
+
+MVC or Model-View-Controller is a architectural pattern mainly used for web applications. It seperates the way data are managed from its output representation, and the way input are captured and the commands to models and views. In PHP, this pattern solves the the problem of getting a good structure to work on. 
+
+On APIne Framework, **Model** represents the way data are managed, **View** is the output representation, and **Controller** commands both the **Model** and the **View**. 
+
 # Requirements
 
 - PHP 5.4 or greater;

@@ -4,15 +4,19 @@ The Cookie utility allows to easily read and write browser cookies. The class fo
 
 ## Usage
 
+To access the configuration utility, you must import the `Cookie` class from the `Core` module.
+
+    use Apine\Core\Cookie;
+
 The class only contains static methods. It is not necessary to instanciate the class. You can directly call its methods.
 
 To read a cookie, use the `get` method.
 
-    $value = Apine\Core\Config::get('cookie_name');
+    $value = Cookie::get('cookie_name');
 
 To write a value to a cookie, use the `set` method.
 
-    Apine\Core\Config::set('cookie_name', $value);
+    Cookie::set('cookie_name', $value);
 
 ## Methods
 

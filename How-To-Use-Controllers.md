@@ -24,7 +24,7 @@ Per example, if you are writting a controller for user management you want to na
 
 ## Actions
 
-An action is a method in a controller class. Its designed to take as an optional argument. Its name is used by the router with the controller name to find and execute the action.
+An action is a method in a controller class. Its designed to take an array as an optional argument. Its name is used by the router with the controller name to find and execute the action.
 
 ### How to call an Action
 

@@ -1,4 +1,4 @@
-*This a draft for our future module for database connection which will replace the Database class. Nothing of this is actual documentation of an existing module. This new module will bring better security and remove the necessity to know *SQL to fetch, insert, update, and delete data from the database.*
+*This a draft for our future module for database connection which may replace the Database class. Nothing of this is actual documentation of an existing module. This new module will bring better security and remove the necessity to know \*SQL to fetch, insert, update, and delete data from the database.*
 
 ## The Idea
 The goal of this module is to make access to database data easier. Its gonna represent a higher level version of the current Database class. It's gonna support the five most commun request types : SELECT, INSERT, REPLACE, UPDATE and DELETE.
