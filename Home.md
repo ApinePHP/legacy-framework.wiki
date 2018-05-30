@@ -9,33 +9,21 @@ APIne already implements a comprehensive session manager, a basic yet effective 
 
 ## What is MVC?
 
-MVC or Model-View-Controller is a architectural pattern mainly used for web applications. It seperates the way data is managed from its output representation, and the way input are captured and the commands to models and views. In PHP, this pattern solves the problem of getting a good structure to work on. 
+MVC or Model-View-Controller is a architectural pattern mainly used for web applications. It separates the way data is managed from its output representation, and the way input are captured and the commands to models and views. In PHP, this pattern solves the problem of getting a good structure to work on. 
 
 On APIne Framework, **Model** represents the way data are managed, **View** is the output representation, and **Controller** commands both the **Model** and the **View**. 
 
 # Requirements
 
-For APIne 1.1 and 1.2
-
 - PHP 5.6 or greater;
 - MySQL 5.6 or MariaDB 10.1 or greater;
 - Apache 2.4 with mod_rewrite.
-
-Planned of APIne 2.0
-
-- PHP 7.0 or greater with PDO extension
-- MySQL 5.6 or MariaDB 10.1 or greater
-- Apache 2.4 with mod_rewrite
 
 # Quick Start
 
 Installing APIne is rather easy. The best way to install is through its Composer package. 
 
-Add the following line to your composer.json file :
-
-    “youmy001/apine-framework”: “^1.1”
-
-Or use the following command :
+Use the following command :
 
     composer require youmy001/apine-framework
     

@@ -2,7 +2,7 @@ APIne Framework requires access to a database for its basic modules like session
 
 > The Database Utility currently only supports connections using a MySQL compatible syntax.
 
-> The Database Utility uses the PDO extention. Therefore PDO must be installed with the required drivers and being active. It normaly is as of PHP 5.4.
+> The Database Utility uses the PDO extension. Therefore PDO must be installed with the required drivers and being active. It normally is as of PHP 5.4.
 
 
 ## Usage
