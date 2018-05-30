@@ -25,18 +25,18 @@ Installing APIne is rather easy. The best way to install is through its Composer
 
 Use the following command :
 
-    composer require youmy001/apine-framework
+    composer require apinephp/legacy-framework
     
-Next, create a new database for APIne if you don't already have one yet, then execute the assistant in a web browser (`http://[domain_name_of_your_project]/vendor/youmy001/apine-framework/install.php`) and follow the instruction on screen.
+Next, create a new database for APIne if you don't already have one yet, then execute the assistant in a web browser (`http://[domain_name_of_your_project]/vendor/apinephp/legacy-framework/install.php`) and follow the instruction on screen.
 
 ## Framework Documentation
 
-* [Requirements & Installation](https://github/Youmy001/apine-framework/wiki/Installation)
-* [Connection to the Database](https://github.com/Youmy001/apine-framework/wiki/Database-Connection)
-* [Application Configuration](https://github.com/Youmy001/apine-framework/wiki/Application-configuration)
-* [How to use Controllers](https://github.com/Youmy001/apine-framework/wiki/How-To-Use-Controllers)
-* [How to use Views](https://github.com/Youmy001/apine-framework/wiki/How-To-Use-Views)
-* [Using Advanced Routing](https://github.com/Youmy001/apine-framework/wiki/Routes)
-* [Use the Entity Models](https://github.com/Youmy001/apine-framework/wiki/Entity-Model)
-* [Extend Users](https://github.com/Youmy001/apine-framework/wiki/Extended-Users)
-* [Translations & Locales](https://github.com/Youmy001/apine-framework/wiki/Translations-and-locales)
+* [Requirements & Installation](https://github/ApinePHP/legacy-framework/wiki/Installation)
+* [Connection to the Database](https://github.com/ApinePHP/legacy-framework/wiki/Database-Connection)
+* [Application Configuration](https://github.com/ApinePHP/legacy-framework/wiki/Application-configuration)
+* [How to use Controllers](https://github.com/ApinePHP/legacy-framework/wiki/How-To-Use-Controllers)
+* [How to use Views](https://github.com/ApinePHP/legacy-framework/wiki/How-To-Use-Views)
+* [Using Advanced Routing](https://github.com/ApinePHP/legacy-framework/wiki/Routes)
+* [Use the Entity Models](https://github.com/ApinePHP/legacy-framework/wiki/Entity-Model)
+* [Extend Users](https://github.com/ApinePHP/legacy-framework/wiki/Extended-Users)
+* [Translations & Locales](https://github.com/ApinePHP/legacy-framework/wiki/Translations-and-locales)
